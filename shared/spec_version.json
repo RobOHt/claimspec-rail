@@ -1,0 +1,17 @@
+{
+  "spec_id": "claimspec-rail-v2026.12.21",
+  "schema_version": "1.0.0",
+  "source_references": [
+    "https://polygrade.com/blog/death-of-traditional-software-development",
+    "https://polygrade.com/blog/ai-agent-orchestration-complex-workflows",
+    "https://polygrade.com/authorization",
+    "https://polygrade.com/payment",
+    "https://polygrade.com/security",
+    "https://polygrade.com/integrations/mcp",
+    "https://polygrade.com/roi-calculator"
+  ],
+  "default_replace_ratio_threshold": 0.60,
+  "default_fast_pay_fee_bps": 420,
+  "default_tcpa_quiet_start_hour": 21,
+  "default_tcpa_quiet_end_hour": 8
+}
